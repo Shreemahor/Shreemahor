@@ -1,0 +1,13 @@
+# Folder names from projects/, best first. Run "python build.py" after any change.
+
+CENTER
+so-arm101
+
+MIDDLE
+fable-friend
+object-identifier
+rawv
+
+EDGE
+data-arrays-java
+java-2d-arrays
