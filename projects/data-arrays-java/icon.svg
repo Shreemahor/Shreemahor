@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<g id="parts" stroke-linejoin="round" stroke-linecap="round">
+<path d="M150 118q-36-34-4-66 14-16 6-30 60 18 40 62-10 18 0 34zM246 118q-36-34-4-66 14-16 6-30 60 18 40 62-10 18 0 34z" fill="#e9fbe0"/>
+<path fill-rule="evenodd" d="M356 160h44q88 0 88 80t-88 84h-60zM376 206v70h22q40 0 40-36t-40-34z" fill="#3fa52a"/>
+<path d="M44 128h340v130q0 104-104 104H148Q44 362 44 258z" fill="#6fdc4a"/>
+<rect x="24" y="356" width="464" height="132" rx="26" fill="#fff"/>
+</g>
+
+</defs>
+<!-- outer outline, then the parts with thinner inner lines, then shading and details -->
+<use href="#parts" stroke="#1b1430" stroke-width="36"/>
+<use href="#parts" stroke="#1b1430" stroke-width="12"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M354 190v70q0 72-76 72h-60" fill="none" stroke="#3fa52a" stroke-width="28"/>
+<path d="M76 208v46q0 34 20 54" fill="none" stroke="#d3f8c2" stroke-width="18"/>
+<path d="M50 134h328v22q-164 40-328 0z" fill="#6b3a22" stroke="#1b1430" stroke-width="10"/>
+<path d="M140 362H50q-20 0-20 20v80q0 20 20 20h90zM256 362h116v120H256z" fill="#6fdc4a"/><path d="M34 462q4 20 18 20h88v-20zM256 462h116v20H256z" fill="#3fa52a"/>
+<g fill="#c9d3e6"><path d="M140 462h116v20H140zM372 462h106q-4 20-18 20h-88z"/></g>
+<path d="M140 362v120M256 362v120M372 362v120" stroke="#1b1430" stroke-width="12"/>
+</g>
+</svg>

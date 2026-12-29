@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<g id="parts" stroke-linejoin="round" stroke-linecap="round">
+<path d="M300 372l72-72 100 94q34 36 0 74t-74 2z" fill="#c21f6b"/>
+<circle cx="212" cy="212" r="188" fill="#ff4f9a"/>
+<circle cx="212" cy="212" r="138" fill="#fff0f6"/>
+</g>
+
+</defs>
+<!-- outer outline, then the parts with thinner inner lines, then shading and details -->
+<use href="#parts" stroke="#1b1430" stroke-width="36"/>
+<use href="#parts" stroke="#1b1430" stroke-width="12"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M66 280a162 162 0 0 0 214 80" fill="none" stroke="#c21f6b" stroke-width="22"/>
+<path d="M64 168a156 156 0 0 1 84-98" fill="none" stroke="#ffc2dc" stroke-width="18"/>
+<path d="M124 190v44M168 150v124M212 118v188M256 160v104M300 190v44" stroke="#ff4f9a" stroke-width="28"/>
+<path d="M384 346l66 62" stroke="#ff4f9a" stroke-width="22"/>
+</g>
+</svg>

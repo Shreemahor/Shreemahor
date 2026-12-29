@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<g id="parts" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 190q0-20 20-20h424q20 0 20 20v250q0 20-20 20H296q-40 26-80 0H44q-20 0-20-20z" fill="#8b45f0"/>
+<path d="M256 196Q170 130 58 158v262q112-24 198 28z" fill="#fff4dc"/>
+<path d="M256 196q86-66 198-38v262q-112-24-198 28z" fill="#fff4dc"/>
+<path d="M256 16Q276 96 356 116Q276 136 256 216Q236 136 156 116Q236 96 256 16Z" fill="#ffc93c"/>
+</g>
+
+</defs>
+<!-- outer outline, then the parts with thinner inner lines, then shading and details -->
+<use href="#parts" stroke="#1b1430" stroke-width="36"/>
+<use href="#parts" stroke="#1b1430" stroke-width="12"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M256 214v218" stroke="#e3c9a8" stroke-width="22"/>
+<path d="M256 196v252" stroke="#1b1430" stroke-width="10"/>
+<g stroke="#8b45f0" stroke-width="20"><path d="M94 212q66-6 122 22M94 266q66-6 122 22M94 320q66-6 122 22M94 374q36-3 70 6"/></g>
+<path d="M296 246q58-36 124-32v158q-66-4-124 30z" fill="#5a22b8" stroke="#1b1430" stroke-width="10"/>
+<circle cx="382" cy="258" r="20" fill="#ffc93c"/>
+<path d="M301 392v-40l38-44 32 36 20-20 24 28v16q-60-2-114 24z" fill="#c79bff"/>
+<path d="M256 62q6 38 34 50" fill="none" stroke="#fff3b8" stroke-width="12"/>
+</g>
+</svg>

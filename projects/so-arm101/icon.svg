@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<g id="parts" stroke-linejoin="round" stroke-linecap="round">
+<path d="M364 276L400 342L474 356L423 411L432 486L364 454L296 486L305 411L254 356L328 342Z" fill="#ffc93c"/>
+<rect x="24" y="386" width="216" height="102" rx="28" fill="#17a7b5"/>
+<path d="M64 110h140l-10 300H70z" fill="#2fd3dc"/>
+<path d="M306 236h58l-14 40 4 44-20 40q-16 12-32-2-46-60 4-122z" fill="#2fd3dc"/>
+<path d="M422 236h-58l14 40-4 44 20 40q16 12 32-2 46-60-4-122z" fill="#2fd3dc"/>
+<rect x="304" y="190" width="104" height="74" rx="22" fill="#17a7b5"/>
+<rect x="-76" y="-76" width="384" height="152" rx="76" transform="translate(134 104) rotate(20)" fill="#2fd3dc"/>
+</g>
+
+</defs>
+<!-- outer outline, then the parts with thinner inner lines, then shading and details -->
+<use href="#parts" stroke="#1b1430" stroke-width="36"/>
+<use href="#parts" stroke="#1b1430" stroke-width="12"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M176 216l-6 158" stroke="#17a7b5" stroke-width="30"/>
+<path d="M92 210l2 130" stroke="#b5f6f5" stroke-width="14"/>
+<path d="M54 414h84" stroke="#2fd3dc" stroke-width="16"/>
+<g transform="translate(134 104) rotate(20)"><path d="M8 56h212" stroke="#17a7b5" stroke-width="22"/><path d="M-10-56h170" stroke="#b5f6f5" stroke-width="16"/></g>
+<g fill="#2c2548" stroke="#1b1430" stroke-width="10"><circle cx="134" cy="104" r="42"/><circle cx="352" cy="183" r="42"/></g>
+<g fill="#b5f6f5"><circle cx="134" cy="104" r="15"/><circle cx="352" cy="183" r="15"/></g>
+<path d="M330 398q-4 26 6 44" fill="none" stroke="#fff3b8" stroke-width="14"/>
+</g>
+</svg>
